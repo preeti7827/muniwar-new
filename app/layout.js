@@ -5,8 +5,8 @@ import "react-modal-video/css/modal-video.css";
 import RootLayoutClient from "./root-layout-client";
 
 export const metadata = {
-  title: "Get Affordable eCommerce web development services in Delhi NCR",
-  description: "Website Development Company in Delhi. Muniwar Is a Team of 15+ Experts Developers, Get Ecommerce Responsive Website, We Comes in Best Website Designing Company.",
+  title: "NGO Website Development Company | NGO CRM & Digital Marketing Services India",
+  description: "We provide NGO website development, donor management systems, CRM software, and digital marketing services to help NGOs increase donations and scale impact.",
 };
 
 export default function RootLayout({ children }) {

@@ -11,154 +11,47 @@ const pageAbout = () => {
     return (
         <>
             <Layout>
-                <section className="section pt-90 banner-about">
-                    <div className="container text-center">
-                        <h6 className="color-grey-400 mb-15">Who we are</h6>
-                        <h2 className="color-brand-1 mb-15">
-                            We are a digital agency that tackles <br className="d-none d-lg-block" />
-                            all your online challenges.
-                        </h2>
-                        <p className="font-md color-grey-400 mb-30">
-                            Social media networks are open to all. Social media is typically used for social interation and <br className="d-none d-lg-block" />
-                            access to news and information, and decison making.
-                        </p>
-                        <div className="box-radius-border mt-50">
-                            <div className="box-list-numbers">
-                                <div className="item-list-number">
-                                    <div className="box-image-bg">
-                                        {" "}
-                                        <img src="assets/imgs/page/homepage3/dispersal.png" alt="iori" />
+                <section className="section banner-service bg-grey-60 position-relative">
+                    <div className="box-banner-abs">
+                        <div className="container">
+                            <div className="row align-items-center">
+                                <div className="col-xxl-6 col-xl-7 col-lg-12">
+                                    <div className="box-banner-service">
+                                        <h1 className="color-brand-1 mb-20">About Muniwar – Digital Solutions Partner for NGOs & Social Organisations</h1>
+                                        <div className="row">
+                                            <div className="col-lg-9">
+                                                <p className="font-xl color-grey-500">We help NGOs, Trusts, and Social Organisations grow their impact through technology, fundraising systems, and digital transformation.</p>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <h2 className="color-brand-1">469K+</h2>
-                                    <p className="color-brand-1 font-lg">Social followers</p>
-                                </div>
-                                <div className="item-list-number">
-                                    <div className="box-image-bg">
-                                        {" "}
-                                        <img src="assets/imgs/page/homepage3/certification.png" alt="iori" />
-                                    </div>
-                                    <h2 className="color-brand-1">25k+</h2>
-                                    <p className="color-brand-1 font-lg">Happy Clients</p>
-                                </div>
-                                <div className="item-list-number">
-                                    <div className="box-image-bg">
-                                        {" "}
-                                        <img src="assets/imgs/page/homepage1/cross2.png" alt="iori" />
-                                    </div>
-                                    <h2 className="color-brand-1">756+</h2>
-                                    <p className="color-brand-1 font-lg">Project Done</p>
-                                </div>
-                                <div className="item-list-number">
-                                    <div className="box-image-bg">
-                                        {" "}
-                                        <img src="assets/imgs/page/homepage3/research.png" alt="iori" />
-                                    </div>
-                                    <h2 className="color-brand-1">100+</h2>
-                                    <p className="color-brand-1 font-lg">Global branch</p>
-                                </div>
-                                <div className="item-list-number">
-                                    <div className="box-image-bg">
-                                        {" "}
-                                        <img src="assets/imgs/page/homepage3/conference.png" alt="iori" />
-                                    </div>
-                                    <h2 className="color-brand-1">240+</h2>
-                                    <p className="color-brand-1 font-lg">Conference</p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </section>
-                <section className="section mt-90 pb-50 bg-core-value">
-                    <div className="container">
-                        <div className="row">
-                            <div className="col-lg-6">
-                                <div className="item-core mb-30">
-                                    <div className="item-image">
-                                        <img src="assets/imgs/page/about/img1.png" alt="iori" />
-                                    </div>
-                                    <div className="item-desc">
-                                        <p className="font-md color-grey-400 mb-15">“Whether you are working from home, at the office or at the job site, we provide flexible tools so you can connect and collaborate on waterfall projects, agile projects and everything in between.”</p>
-                                        <h6 className="color-brand-1">Ralph Edwards</h6>
-                                        <span className="color-grey-500 font-xs">Chairman of the board</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-6">
-                                <div className="item-core mb-30">
-                                    <div className="item-image">
-                                        <img src="assets/imgs/page/about/img2.png" alt="iori" />
-                                    </div>
-                                    <div className="item-desc">
-                                        <p className="font-md color-grey-400 mb-15">“We created a revolutionary online knowledge and competencies assessment solution. It empowers thousands of organizations worldwide to grow by allowing them to get a broader picture and draw better conclusions”</p>
-                                        <h6 className="color-brand-1">Ralph Edwards</h6>
-                                        <span className="color-grey-500 font-xs">Chairman of the board</span>
-                                    </div>
-                                </div>
+                    <div className="row m-0">
+                        <div className="col-xxl-6 col-xl-6 col-lg-6" />
+                        <div className="col-xxl-6 col-xl-6 col-lg-6 pr-0">
+                            <div className="d-none d-xxl-block pl-70">
+                                <img className="w-100 d-block" src="assets/imgs/page/blog/banner.png" alt="iori" />
                             </div>
                         </div>
-                        <div className="row box-list-core-value">
-                            <div className="col-lg-4 mb-70">
-                                <div className="box-core-value">
-                                    <div className="shape-left shape-1" />
-                                    <h3 className="color-brand-1 mb-15">Core values</h3>
-                                    <p className="font-md color-grey-400">We break down barriers so teams can focus on what matters – working together to create products their customers love.</p>
+                    </div>
+                </section>
+                <section className="section  pt-50 pb-50">
+                    <div className="container">
+                        <div className="box-cover-border">
+                            <div className="row align-items-center">
+                                <div className="col-lg-6">
+                                    <img className="d-block" src="assets/imgs/page/homepage2/img-marketing.png" alt="iori" />
                                 </div>
-                            </div>
-                            <div className="col-lg-4">
-                                <ul className="list-core-value">
-                                    <li>
-                                        {" "}
-                                        <span className="ticked" />
-                                        <h5 className="color-brand-1 mb-5">Customers First</h5>
-                                        <div className="box-border-dashed">
-                                            <p className="font-md color-grey-500 mb-20">Our company exists to help merchants sell more. We make every decision and measure every outcome based on how well it serves our customers.</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        {" "}
-                                        <span className="ticked" />
-                                        <h5 className="color-brand-1 mb-5">Act With Integrity</h5>
-                                        <div className="box-border-dashed">
-                                            <p className="font-md color-grey-500 mb-20">We’re honest, transparent and committed to doing what’s best for our customers and our company. We openly collaborate in pursuit of the truth. We have no tolerance for politics, hidden agendas or passive-aggressive behavior.</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        {" "}
-                                        <span className="ticked" />
-                                        <h5 className="color-brand-1 mb-5">Make a Difference Every Day</h5>
-                                        <div className="box-border-dashed">
-                                            <p className="font-md color-grey-500 mb-20">Our company exists to help merchants sell more. We make every decision and measure every outcome based on how well it serves our customers.</p>
-                                        </div>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div className="col-lg-4">
-                                <ul className="list-core-value">
-                                    <li>
-                                        {" "}
-                                        <span className="ticked" />
-                                        <h5 className="color-brand-1 mb-5">Think Big</h5>
-                                        <div className="box-border-dashed">
-                                            <p className="font-md color-grey-500 mb-20">Being the world's leading commerce platform requires unrivaled vision, innovation and execution. We never settle. We challenge our ideas of what’s possible in order to better meet the needs of our customers.</p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        {" "}
-                                        <span className="ticked" />
-                                        <h5 className="color-brand-1 mb-5">Do the right thing</h5>
-                                        <div className="box-border-dashed">
-                                            <p className="font-md color-grey-500 mb-20">Integrity is the foundation for everything we do. We are admired and respected for our commitment to honesty, trust, and transparency. </p>
-                                        </div>
-                                    </li>
-                                    <li>
-                                        {" "}
-                                        <span className="ticked" />
-                                        <h5 className="color-brand-1 mb-5">Stronger united</h5>
-                                        <div className="box-border-dashed">
-                                            <p className="font-md color-grey-500 mb-20">We’ve created a positive and inclusive culture that fosters open, honest, and meaningful relationships.</p>
-                                        </div>
-                                    </li>
-                                </ul>
+                                <div className="col-lg-6">
+                                    <div className="box-info-video">
+                                        <h2 className="color-brand-1 mt-15 mb-20">Who We Are</h2>
+                                        <p className="font-md color-grey-500">Muniwar is a specialized NGO digital solutions company focused on helping NGOs, Trusts, Societies, and Section 8 Companies build strong digital foundations.</p>
+                                        <p className="font-md color-grey-500">We provide end-to-end services including NGO website development, donor management systems, CRM solutions, mobile app development, and digital marketing for NGOs.</p>
+                                        <p className="font-md color-grey-500">Our goal is simple &mdash; to help social organisations increase funding, improve operational efficiency, and scale their impact using the right technology and strategies.</p>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>

@@ -4,6 +4,7 @@ import Link from "next/link";
 import React, { useState } from "react";
 import Accordion from "../components/elements/Accordion";
 import Layout from "../components/layout/Layout";
+import CTA from "../components/cta/Cta";
 import Testimonial from "../components/slider/Testimonial";
 
 const HomePage1 = () => {
@@ -19,7 +20,7 @@ const HomePage1 = () => {
                 <section className="section banner-6">
                     <div className="container">
                         <div className="row align-items-end">
-                            <div className="col-xl-6 d-none d-xl-block">
+                            <div className="col-xl-5 d-none d-xl-block">
                                 <div className="box-banner-6">
                                     <div className="img-testimonials-1 shape-1">
                                         <img src="assets/imgs/page/homepage6/testimonial.png" alt="iori" />
@@ -30,24 +31,24 @@ const HomePage1 = () => {
                                     <img className="img-main" src="assets/imgs/page/home/muniwar-home-banner.png" alt="Muniwar Banner" />
                                 </div>
                             </div>
-                            <div className="col-xl-6">
+                            <div className="col-xl-7">
                                 <div className="box-banner-right-home6">
                                     <span className="title-line line-48">Performance. Data. Growth.</span>
-                                    <h1 className="color-brand-1 mb-20 mt-5">Strategic Consulting for Scalable Business Growth</h1>
+                                    <h1 className="color-brand-1 mb-20 mt-5">NGO Website Development & Digital Solutions to Increase Donations and Impact</h1>
                                     <div className="row">
                                         <div className="col-lg-10">
-                                            <p className="font-lg color-grey-500 mb-20">We help&nbsp;<strong>NGOs, marketplaces, and growth-focused businesses</strong>&nbsp;scale impact and revenue through&nbsp;<strong>performance marketing, advanced analytics, and AI-powered growth strategies</strong></p>
+                                            <p className="font-xl color-grey-500 mb-20">We help NGOs, Trusts, and Social Organisations build high-performing websites, donor management systems, and digital fundraising strategies to grow sustainably.</p>
                                         </div>
                                     </div>
                                     <div className="box-button mt-20">
                                         <Link className="btn btn-default mb-15 pl-10 font-sm-bold hover-up btn-two-rounded" href="#">
-                                            Get Started
+                                            Get Free NGO Audit
                                             <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                             </svg>
                                         </Link>
                                        <Link className="btn btn-default mb-15 pl-10 font-sm-bold hover-up btn-two-rounded" href="#">
-                                            Explore Our Solutions
+                                            Book Strategy Consultation
                                             <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                             </svg>
@@ -60,12 +61,36 @@ const HomePage1 = () => {
                 </section>
                 <section className="section mt-100">
                     <div className="container">
+                        <div className="row mt-50">
+                            <div className="col-xl-6 col-lg-12 mb-40">
+                                <h2 className="color-brand-1 mt-10 mb-15">Digital Growth Solutions for NGOs, Trusts & Social Organisations</h2>
+                                <p className="font-md color-grey-500">Muniwar is a specialized NGO technology partner providing end-to-end digital solutions for NGOs, Trusts, Societies, and Section 8 Companies.</p>
+                                <p className="font-md color-grey-500">From NGO website development and donor management systems to digital marketing and fundraising strategies — we help social organisations increase donations, improve operations, and scale their impact.</p>
+                                <div className="mt-30 text-start">
+                                    <Link className="btn btn-brand-1 hover-up" href="#">
+                                        Learn more
+                                    </Link>
+                                </div>
+                            </div>
+                            <div className="col-xl-6 col-lg-12">
+                                <div className="box-video-business">
+                                    <div className="item-video">
+                                        <img className="bd-rd4" src="assets/imgs/page/homepage3/img1.png" alt="iori" />
+                                    </div>
+                                    <div className="box-image-right">
+                                        <img className="bd-rd4 mb-20" src="assets/imgs/page/homepage3/img2.png" alt="iori" />
+                                        <img className="bd-rd4" src="assets/imgs/page/homepage3/img3.png" alt="iori" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section className="section mt-50 bg-grey-80 bg-plan pt-110 pb-110">
+                    <div className="container">
                         <div className="row align-items-end">
                             <div className="col-lg-8 col-md-8">
-                                <h2 className="color-brand-1 mb-20">What We Do</h2>
-                                <p className="font-lg color-gray-500">
-                                    End-to-end growth consulting powered by performance marketing, data intelligence, and AI automation — built for organizations that want sustainable scale.
-                                </p>
+                                <h2 className="color-brand-1 mb-20">Our Core NGO Digital Services</h2>
                             </div>
                             <div className="col-lg-4 col-md-4 text-md-end text-start">
                                 <a className="btn btn-default font-sm-bold pl-0">
@@ -78,22 +103,16 @@ const HomePage1 = () => {
                         </div>
                         <div className="row mt-50">
                             <div className="col-lg-4 col-md-6 col-sm-6">
-                                <div className="card-offer hover-up">
+                                <div className="service-card-offer hover-up">
                                     <div className="card-image">
                                         <img src="assets/imgs/page/homepage1/cross.png" alt="iori" />
                                     </div>
                                     <div className="card-info">
-                                        <h4 className="color-brand-1 mb-15">NGO Fundraising & Donor Growth</h4>
-                                        <p className="font-md color-grey-500 mb-15">We help nonprofits scale donations, reach the right donors, and maximize lifetime value using data-driven fundraising strategies.</p>
-                                        <ul className="mt-3">
-                                            <li>Donation funnel optimization</li>
-                                            <li>Donor acquisition campaigns</li>
-                                            <li>Email &amp; WhatsApp donor nurturing</li>
-                                            <li>Crowdfunding &amp; event campaigns</li>
-                                        </ul>
+                                        <h3 className="color-brand-1 mb-15">Professional NGO Website Development Company</h3>
+                                        <p className="font-md color-grey-500 mb-15">We design and develop fast, secure, and SEO-optimized NGO websites that build trust and drive donations. Our websites are fully responsive, donation-ready, and compliant with Indian regulations including FCRA requirements.</p>
                                         <div className="box-button-offer">
                                             <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                Explore NGO Solutions
+                                                Read more
                                                 <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                                 </svg>
@@ -103,22 +122,16 @@ const HomePage1 = () => {
                                 </div>
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-6">
-                                <div className="card-offer hover-up">
+                                <div className="service-card-offer hover-up">
                                     <div className="card-image">
-                                        <img src="assets/imgs/page/homepage1/cross2.png" alt="iori" />
+                                        <img src="assets/imgs/page/homepage1/cross.png" alt="iori" />
                                     </div>
                                     <div className="card-info">
-                                        <h4 className="color-brand-1 mb-15">Performance Marketing & Media Buying</h4>
-                                        <p className="font-md color-grey-500 mb-15">ROI-focused advertising across search, social, programmatic, and marketplaces — optimized for growth and efficiency.</p>
-                                        <ul class="mt-3">
-                                            <li>Paid search & paid social</li>
-                                            <li>Display, video & OTT advertising</li>
-                                            <li>Remarketing & affiliate marketing</li>
-                                            <li>Amazon & Flipkart Ads</li>
-                                        </ul>
+                                        <h3 className="color-brand-1 mb-15">Donor Management System & NGO CRM Software</h3>
+                                        <p className="font-md color-grey-500 mb-15">Manage donors, track contributions, and automate communication with our custom NGO CRM software. Replace manual processes with smart systems designed for efficiency and transparency.</p>
                                         <div className="box-button-offer">
                                             <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                View Performance Marketing Services
+                                                Read more
                                                 <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                                 </svg>
@@ -128,22 +141,16 @@ const HomePage1 = () => {
                                 </div>
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-6">
-                                <div className="card-offer hover-up">
+                                <div className="service-card-offer hover-up">
                                     <div className="card-image">
-                                        <img src="assets/imgs/page/homepage1/cross3.png" alt="iori" />
+                                        <img src="assets/imgs/page/homepage1/cross.png" alt="iori" />
                                     </div>
                                     <div className="card-info">
-                                        <h4 className="color-brand-1 mb-15">Data, Analytics & AI-Powered Growth</h4>
-                                        <p className="font-md color-grey-500 mb-15">Turn data into decisions with analytics, automation, and AI-driven optimization.</p>
-                                        <ul class="mt-3">
-                                            <li>Web & app analytics</li>
-                                            <li>Conversion rate optimization</li>
-                                            <li>Marketing automation</li>
-                                            <li>AI-SEO, predictive modeling & personalization</li>
-                                        </ul>
+                                        <h3 className="color-brand-1 mb-15">Mobile App Development for NGOs & Charities</h3>
+                                        <p className="font-md color-grey-500 mb-15">Engage donors and volunteers through scalable NGO mobile applications. From donation apps to community platforms, we build solutions that improve engagement and accessibility.</p>
                                         <div className="box-button-offer">
                                             <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                AI-SEO, predictive modeling & personalization
+                                                Read more
                                                 <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                                 </svg>
@@ -155,12 +162,13 @@ const HomePage1 = () => {
                         </div>
                     </div>
                 </section>
-                <section className="section mt-50 bg-grey-80 bg-plan pt-110 pb-110">
+                <section className="section mt-100">
                     <div className="container">
                         <div className="row mt-50 align-items-center">
                             <div className="col-lg-6 mb-30">
                                 <div className="title-line mb-10">Why Choose Us</div>
-                                <h2 className="color-brand-1">Why Choose<br/>Muniwar Technologies</h2>
+                                <h2 className="color-brand-1 mb-20">Why Most NGOs Struggle with Digital Growth</h2>
+                                 <p className="font-xl color-grey-500">Many NGOs face challenges in scaling their impact due to lack of proper digital systems:</p>
                             </div>
                             <div className="col-lg-6">
                                 <div className="card-offer card-we-do hover-up">
@@ -170,18 +178,10 @@ const HomePage1 = () => {
                                     <div className="card-info">
                                         <h4 className="color-brand-1 mb-10">
                                             <a className="color-brand-1" href="What makes us different from others? We give holistic solutions with strategy, design & technology.">
-                                                NGO-First Growth Expertise
+                                                Poor Website Conversion
                                             </a>
                                         </h4>
-                                        <p className="font-md color-grey-500 mb-5">We understand fundraising, donor psychology, and mission-driven growth — not just ads.</p>
-                                        <div className="box-button-offer">
-                                            <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                Learn More
-                                                <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                                </svg>
-                                            </a>
-                                        </div>
+                                        <p className="font-md color-grey-500 mb-5">Poorly designed websites that fail to convert visitors into donors</p>
                                     </div>
                                 </div>
                             </div>
@@ -193,18 +193,10 @@ const HomePage1 = () => {
                                     <div className="card-info">
                                         <h4 className="color-brand-1 mb-10">
                                             <a className="color-brand-1" href="No lag time, no lost effort when priorities change, no email black hole. As team collaboration improves">
-                                                Data Before Decisions
+                                                No Donor CRM
                                             </a>
                                         </h4>
-                                        <p className="font-md color-grey-500 mb-5">Every strategy is backed by analytics, dashboards, and measurable KPIs.</p>
-                                        <div className="box-button-offer">
-                                            <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                Learn More
-                                                <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                                </svg>
-                                            </a>
-                                        </div>
+                                        <p className="font-md color-grey-500 mb-5">No structured donor management system or CRM </p>
                                     </div>
                                 </div>
                             </div>
@@ -216,18 +208,10 @@ const HomePage1 = () => {
                                     <div className="card-info">
                                         <h4 className="color-brand-1 mb-10">
                                             <a className="color-brand-1" href="Share updates instantly within our project management software, and get the entire team collaborating">
-                                                AI-Powered Optimization
+                                                Low Online Visibility
                                             </a>
                                         </h4>
-                                        <p className="font-md color-grey-500 mb-5">We use AI to improve targeting, content, bidding, and personalization at scale.</p>
-                                        <div className="box-button-offer">
-                                            <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                Learn More
-                                                <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                                </svg>
-                                            </a>
-                                        </div>
+                                        <p className="font-md color-grey-500 mb-5">Limited online visibility and SEO presence</p>
                                     </div>
                                 </div>
                             </div>
@@ -239,18 +223,10 @@ const HomePage1 = () => {
                                     <div className="card-info">
                                         <h4 className="color-brand-1 mb-10">
                                             <a className="color-brand-1" href="Seamless importing and round-tripping of Microsoft Project plans, Excel files & CSV files.">
-                                                Full-Funnel Ownership
+                                                Weak Fundraising Strategy
                                             </a>
                                         </h4>
-                                        <p className="font-md color-grey-500 mb-5">From awareness to conversion to retention — we manage the entire growth journey.</p>
-                                        <div className="box-button-offer">
-                                            <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                Learn More
-                                                <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                                </svg>
-                                            </a>
-                                        </div>
+                                        <p className="font-md color-grey-500 mb-5">Ineffective digital fundraising strategies </p>
                                     </div>
                                 </div>
                             </div>
@@ -262,317 +238,94 @@ const HomePage1 = () => {
                                     <div className="card-info">
                                         <h4 className="color-brand-1 mb-10">
                                             <a className="color-brand-1" href="What makes us different from others? We give holistic solutions with strategy, design & technology.">
-                                                Unlimited ways to work
+                                                No Automation
                                             </a>
                                         </h4>
-                                        <p className="font-md color-grey-500 mb-5">Your site is not complete with only landings. Get essential inner pages using our ready demos.</p>
-                                        <div className="box-button-offer">
-                                            <a className="btn btn-default font-sm-bold pl-0 color-brand-1">
-                                                Learn More
-                                                <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                                </svg>
-                                            </a>
-                                        </div>
+                                        <p className="font-md color-grey-500 mb-5">Lack of automation in operations</p>                                       
                                     </div>
                                 </div>
                             </div>
+                            <p className="font-xl color-grey-500 text-center">We solve these problems with tailored digital solutions for NGOs.</p>
                         </div>
                     </div>
                 </section>
-                 <section className="section counter-sec mt-50">
-                    <div className="container">
-                        <div className="outer-box">
-                            <div className="row mt-50">
-                            <div className="col-xl-5 col-lg-3">
-                                <h2 className="text-white mb-20">
-                                    Impact That Speaks for Itself
-                                </h2>
-                                <ul class="list">
-                                    <li><i class="fa-regular fa-check"></i> Multiple industries served: NGOs, eCommerce, Real Estate</li>
-                                    <li><i class="fa-regular fa-check"></i> Trusted by global brands &amp; mission-driven organizations</li>
-                                </ul>
-                            </div>
-                            <div className="col-xl-7 col-lg-9">
+                 <section className="section counter-sec">
+                   <div className="container mt-80">
+                    <div className="row">
+                        <div className="col-xl-12 mb-30">
+                            <div className="card-radius-32 bg-grey-60">
                                 <div className="row">
-                                    <div className="col-lg-6 col-md-3 col-sm-6 col-6 text-center mb-20">
-                                        <div className="inner-box">
-                                             <h2 className="title">10M+</h2>
-                                             <p className="sub-title">Lives reached globally</p>
-                                        </div> 
-                                    </div>
-                                    <div className="col-lg-6 col-md-3 col-sm-6 col-6 text-center mb-20">
-                                        <div className="inner-box">
-                                             <h2 className="title">100+</h2>
-                                             <p className="sub-title">Campaigns scaled successfully</p>
-                                        </div>  
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>  
-                    </div>
-                    <div className="border-bottom mt-70" />
-                </section>
-                <section className="section mt-40 mb-40">
-                    <div className="container">
-                        <div className="row align-items-center mt-50">
-                            <div className="col-lg-4 col-md-12 col-sm-12 mb-30">
-                                {" "}
-                                <span className="title-line line-48">How it work</span>
-                                <h2 className="color-brand-1 mt-10 mb-20">Our Growth Process</h2>
-                                <p className="color-grey-500 font-md">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's</p>
-                            </div>
-                            <div className="col-lg-4 col-md-6 col-sm-6">
-                                <div className="card-offer-style-2 card-left bg-white">
-                                    <div className="card-offer hover-up">
-                                        <div className="card-image">
-                                            <img src="assets/imgs/page/homepage1/cross2.png" alt="iori" />
-                                        </div>
-                                        <div className="card-info">
-                                            <h4 className="color-brand-1 mb-15">Discovery & Strategy</h4>
-                                            <p className="font-md color-grey-500 mb-15">We analyze your mission, audience, data, and growth barriers to define clear objectives.</p>
+                                    <div className="col-lg-6">
+                                        <div className="box-cover-pd">
+                                            <div className="box-image-rd-30">
+                                                <img className="w-100" src="assets/imgs/page/homepage12/business.png" alt="iori" />
+                                            </div>
                                         </div>
                                     </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-4 col-md-6 col-sm-6">
-                                <div className="card-offer-style-2 card-left bg-grey-60">
-                                    <div className="card-offer hover-up">
-                                        <div className="card-image">
-                                            <img src="assets/imgs/page/homepage1/cross.png" alt="iori" />
+                                    <div className="col-lg-6">
+                                        <div className="box-cover-pd-2">
+                                            <h2 className="color-brand-1 mb-30">
+                                               Our Digital Transformation Process for NGOs
+                                            </h2>
+                                            <div className="item-number hover-up">
+                                                <div className="num-ele">1</div>
+                                                <div className="info-num">
+                                                    <h3 className="color-brand-1">NGO Digital Audit</h3>
+                                                    <p className="font-md color-grey-500">We analyze your website, fundraising channels, and digital presence.</p>
+                                                </div>
+                                            </div>
+                                            <div className="item-number hover-up">
+                                                <div className="num-ele">2</div>
+                                                <div className="info-num">
+                                                    <h3 className="color-brand-1">Strategy & Planning</h3>
+                                                    <p className="font-md color-grey-500">We create a customized roadmap for growth and fundraising.</p>
+                                                </div>
+                                            </div>
+                                            <div className="item-number hover-up">
+                                                <div className="num-ele">3</div>
+                                                <div className="info-num">
+                                                    <h3 className="color-brand-1">Development & Implementation</h3>
+                                                    <p className="font-md color-grey-500">We build websites, CRM systems, apps, and platforms.</p>
+                                                </div>
+                                            </div>
+                                            <div className="item-number hover-up">
+                                                <div className="num-ele">4</div>
+                                                <div className="info-num">
+                                                    <h3 className="color-brand-1">Growth & Optimization</h3>
+                                                    <p className="font-md color-grey-500">We continuously improve performance and increase donations.</p>
+                                                </div>
+                                                </div>
                                         </div>
-                                        <div className="card-info">
-                                            <h4 className="color-brand-1 mb-15">Execution & Optimization</h4>
-                                            <p className="font-md color-grey-500 mb-15">Campaigns are launched across the right channels and optimized continuously using real-time data.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="row">
-                            <div className="col-lg-2 col-md-4 col-sm-6 col-12">
-                                <div className="card-small">
-                                    <div className="card-image">
-                                        <Link href="#">
-                                            <div className="box-image">
-                                                <img src="assets/imgs/page/homepage3/certification.png" alt="iori" />
-                                            </div>
-                                        </Link>
-                                    </div>
-                                    <div className="card-info">
-                                        <Link href="#">
-                                            <h6 className="color-brand-1 icon-up">Certification</h6>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-2 col-md-4 col-sm-6 col-12">
-                                <div className="card-small">
-                                    <div className="card-image">
-                                        <Link href="#">
-                                            <div className="box-image">
-                                                <img src="assets/imgs/page/homepage3/conference.png" alt="iori" />
-                                            </div>
-                                        </Link>
-                                    </div>
-                                    <div className="card-info">
-                                        <Link href="#">
-                                            <h6 className="color-brand-1 icon-up">Conference</h6>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-2 col-md-4 col-sm-6 col-12">
-                                <div className="card-small">
-                                    <div className="card-image">
-                                        <Link href="#">
-                                            <div className="box-image">
-                                                <img src="assets/imgs/page/homepage3/research.png" alt="iori" />
-                                            </div>
-                                        </Link>
-                                    </div>
-                                    <div className="card-info">
-                                        <Link href="#">
-                                            <h6 className="color-brand-1 icon-up">Research</h6>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-2 col-md-4 col-sm-6 col-12">
-                                <div className="card-small">
-                                    <div className="card-image">
-                                        <Link href="#">
-                                            <div className="box-image">
-                                                <img src="assets/imgs/page/homepage3/dispersal.png" alt="iori" />
-                                            </div>
-                                        </Link>
-                                    </div>
-                                    <div className="card-info">
-                                        <Link href="#">
-                                            <h6 className="color-brand-1 icon-up">Dispersal</h6>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-2 col-md-4 col-sm-6 col-12">
-                                <div className="card-small">
-                                    <div className="card-image">
-                                        <Link href="#">
-                                            <div className="box-image">
-                                                <img src="assets/imgs/page/homepage3/enterprise.png" alt="iori" />
-                                            </div>
-                                        </Link>
-                                    </div>
-                                    <div className="card-info">
-                                        <Link href="#">
-                                            <h6 className="color-brand-1 icon-up">Enterprise</h6>
-                                        </Link>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-2 col-md-4 col-sm-6 col-12">
-                                <div className="card-small">
-                                    <div className="card-image">
-                                        <Link href="#">
-                                            <div className="box-image">
-                                                <img src="assets/imgs/page/homepage3/team-building.png" alt="iori" />
-                                            </div>
-                                        </Link>
-                                    </div>
-                                    <div className="card-info">
-                                        <Link href="#">
-                                            <h6 className="color-brand-1 icon-up">Team Building</h6>
-                                        </Link>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
+                </div>
                 </section>
-                <section className="section pt-40 mb-30 bg-faqs">
+                <section className="section">
                     <div className="container">
-                        <div className="row align-items-end">
-                            <div className="col-lg-8 col-md-8">
-                                <h2 className="color-brand-1 mb-20">Frequently asked questions</h2>
-                                <p className="font-lg color-gray-500">
-                                    Feeling inquisitive? Have a read through some of our FAQs or
-                                    <br className="d-none d-lg-block" /> contact our supporters for help
-                                </p>
-                            </div>
-                            <div className="col-lg-4 col-md-4 text-md-end text-start">
-                                <a className="btn btn-default font-sm-bold pl-0">
-                                    Contact Us
-                                    <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div className="row mt-50 mb-100">
-                            <div className="col-xl-3 col-lg-4">
-                                <ul className="list-faqs nav nav-tabs" role="tablist">
-                                    <li>
-                                        <a className={activeIndex === 1 ? "active" : ""} onClick={() => handleOnClick(1)}>
-                                            <span>General Support</span>
-                                            <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                            </svg>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className={activeIndex === 2 ? "active" : ""} onClick={() => handleOnClick(2)}>
-                                            <span>Order / Purchase</span>
-                                            <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                            </svg>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className={activeIndex === 3 ? "active" : ""} onClick={() => handleOnClick(3)}>
-                                            <span>Download / Install</span>
-                                            <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                            </svg>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className={activeIndex === 4 ? "active" : ""} onClick={() => handleOnClick(4)}>
-                                            <span>Technology</span>
-                                            <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                            </svg>
-                                        </a>
-                                    </li>
-                                    <li>
-                                        <a className={activeIndex === 5 ? "active" : ""} onClick={() => handleOnClick(5)}>
-                                            <span>Your Account</span>
-                                            <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                            </svg>
-                                        </a>
-                                    </li>
-                                </ul>
-                                <div className="mt-80 text-start mb-40">
-                                    <Link className="btn btn-brand-1 hover-up" href="#">
-                                        Contact Us
-                                    </Link>
-                                    <a className="btn btn-default font-sm-bold hover-up" href="#">
-                                        Support Center
-                                        <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                        </svg>
-                                    </a>
-                                </div>
-                            </div>
-                            <div className="col-xl-9 col-lg-8">
-                                <div className="tab-content tab-content-slider">
-                                    <div className={activeIndex === 1 ? "tab-pane fade active show" : "tab-pane fade"}>
-                                        <Accordion />
-                                    </div>
-                                    <div className={activeIndex === 2 ? "tab-pane fade active show" : "tab-pane fade"}>
-                                        <Accordion />
-                                    </div>
-                                    <div className={activeIndex === 3 ? "tab-pane fade active show" : "tab-pane fade"}>
-                                        <Accordion />
-                                    </div>
-                                    <div className={activeIndex === 4 ? "tab-pane fade active show" : "tab-pane fade"}>
-                                        <Accordion />
-                                    </div>
-                                    <div className={activeIndex === 5 ? "tab-pane fade active show" : "tab-pane fade"}>
-                                        <Accordion />
+                        <div className="row mt-50 align-items-center">
+                            <div className="col-lg-6">
+                                <div className="box-images-project">
+                                    <div className="box-images">
+                                        {" "}
+                                        <img className="img-main-2" src="assets/imgs/page/homepage2/img2.png" alt="iori" />
+                                        <div className="shape-1 image-4">
+                                            {" "}
+                                            <img src="assets/imgs/page/homepage2/certify.png" alt="iori" />
+                                        </div>
+                                        <div className="shape-2 image-5">
+                                            {" "}
+                                            <img src="assets/imgs/page/homepage2/fly.png" alt="iori" />
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                    </div>
-                    <div className="border-bottom" />
-                </section>
-                <section className="section mt-50 bg-plant">
-                    <div className="container">
-                        <div className="row align-items-end">
-                            <div className="col-lg-8 col-md-8">
-                                <h2 className="color-brand-1 mb-20">What our custommers are saying</h2>
-                                <p className="font-lg color-gray-500">
-                                    Hear from our users who have saved thousands on their Startup
-                                    <br className="d-none d-lg-block" /> and SaaS solution spend
-                                </p>
-                            </div>
-                            <div className="col-lg-4 col-md-4 text-md-end text-start">
-                                <a className="btn btn-default font-sm-bold pl-0">
-                                    View All
-                                    <svg className="w-6 h-6 icon-16 ml-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div className="mt-50">
-                            <div className="box-swiper">
-                                <div className="swiper-container swiper-group-3">
-                                    <Testimonial />
-                                    <div className="swiper-pagination swiper-pagination-2 swiper-pagination-group-3" />
-                                </div>
+                            <div className="col-lg-6">
+                                <div className="title-line mb-10">Trust</div>
+                                <h2 className="color-brand-1 mb-15">Trusted Digital Partner for NGOs</h2>
+                               <p className="font-md color-grey-500">We understand the unique challenges of NGOs, including compliance, fundraising, and donor management. Our solutions are designed specifically for the social sector — helping organisations grow sustainably and transparently.</p>
                             </div>
                         </div>
                     </div>
@@ -697,6 +450,7 @@ const HomePage1 = () => {
                         </div>
                     </div>
                 </section>
+                 <CTA></CTA>
             </Layout>
         </>
     );

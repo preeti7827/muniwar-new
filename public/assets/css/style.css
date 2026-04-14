@@ -170,7 +170,9 @@ q:after {
   content: "";
   content: none;
 }
-
+p{
+  margin-bottom: 15px;
+}
 table {
   border-collapse: collapse;
   border-spacing: 0;
@@ -428,10 +430,10 @@ h6 {
 }
 
 .font-md {
-  font-weight: 500 !important;
-  font-family: "Manrope", sans-serif !important;
-  line-height: 24px !important;
-  font-size: 16px !important;
+  font-weight: 400;
+  font-family: "Manrope", sans-serif;
+  line-height: 26px;
+  font-size: 16px;
 }
 
 .font-sm {
@@ -947,13 +949,13 @@ body {
   position: relative;
 }
 .btn.btn-brand-1 {
-  padding: 15px 24px;
-  color: #FFE7BB;
-  background: #024430;
-  border-radius: 4px;
-  font-size: 14px;
-  line-height: 18px;
-  font-weight: 700;
+     color: #fff;
+    background: #2b4680;
+    border-radius: 6px;
+    padding: 15px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 18px;
 }
 .btn.btn-brand-1 svg {
   color: #FFE7BB;
@@ -991,8 +993,8 @@ body {
   transition-duration: 0.2s;
 }
 .btn.btn-default.color-brand-1 svg {
-  color: #024430;
-  transition-duration: 0.2s;
+    color: #2b4680;
+    transition-duration: .2s;
 }
 .btn.btn-tag {
   padding: 6px 10px 6px 11px;
@@ -1858,17 +1860,36 @@ body {
   border-color: #AFEAE4;
   box-shadow: 0px 0px 30px 0px rgba(14, 41, 50, 0.08);
 }
-
-.card-offer {
-     border: 1px solid #AFEAE4;
+.service-card-offer {
     background: #fff;
+    border: 1px solid #2b46809c;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    padding: 40px 30px 30px;
+    height: 400px;
+}
+.service-card-offer h3 {
+   font-size: 20px;
+   line-height: 30px;
+}
+.service-card-offer:hover {
+  box-shadow: 0px 0px 30px 0px rgba(14, 41, 50, 0.08);
+  border: 1px solid #2b46809c;
+}
+.card-offer {
+    background: #fff;
+    border: 1px solid #2b46809c;
     border-radius: 8px;
     margin-bottom: 30px;
     padding: 40px 30px 30px;
 }
+.card-offer h3 {
+   font-size: 20px;
+   line-height: 30px;
+}
 .card-offer:hover {
   box-shadow: 0px 0px 30px 0px rgba(14, 41, 50, 0.08);
-  border: 1px solid #AFEAE4;
+  border: 1px solid #2b46809c;
 }
 .card-offer .card-image {
   height: 75px;
@@ -5932,18 +5953,18 @@ footer a {
   margin-bottom: 40px;
 }
 .item-number .num-ele {
-  background-color: #024430;
-  height: 83px;
-  width: 83px;
-  max-width: 83px;
-  min-width: 83px;
-  line-height: 83px;
-  text-align: center;
-  font-size: 48px;
-  color: #FFE7BB;
-  font-weight: bold;
-  margin-right: 20px;
-  border-radius: 50%;
+    text-align: center;
+    color: #fff;
+    background-color: #42b754;
+    border-radius: 50%;
+    width: 83px;
+    min-width: 83px;
+    max-width: 83px;
+    height: 83px;
+    margin-right: 30px;
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 83px;
 }
 .item-number .info-num {
   width: 100%;
@@ -6377,16 +6398,16 @@ footer a {
   width: 100%;
   text-align: left;
 }
-.box-banner-6::before {
-  content: "";
-  height: 620px;
-  width: 620px;
-  background-color: #FFE7BB;
-  border-radius: 50%;
-  position: absolute;
-  bottom: -140px;
-  left: -15px;
-  z-index: 1;
+.box-banner-6:before {
+    content: "";
+    z-index: 1;
+    background-color: #2b4680;
+    border-radius: 50%;
+    width: 520px;
+    height: 520px;
+    position: absolute;
+    bottom: -65px;
+    left: 10px;
 }
 .box-banner-6 .img-main {
   position: relative;
@@ -7691,8 +7712,11 @@ textarea.textarea-control {
   margin-bottom: 8px !important;
 }
 .box-steps-small .item-number .info-num .font-md {
-  font-size: 14px;
-  line-height: 18px;
+    font-family: Manrope, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    line-height: 26px !important;
+    margin-bottom: 20px;
 }
 .box-steps-small .item-number:hover .num-ele, .box-steps-small .item-number.active .num-ele {
   background-color: #06D6A0;
@@ -9654,16 +9678,17 @@ footer.footer-4 {
     padding-left: 20px;
 }
 .card-info ul li {
+      text-align: left;
+    color: #595b62;
+    font-weight: 400;
     margin: 0 auto;
     font-size: 16px;
     line-height: 28px;
-    transition: all 300ms ease;
-    list-style: disc;
-    text-align: left;
-    color: #595b62;
+    list-style: outside;
+    transition: all .3s;
 }
 .color-brand-1 {
-    color: #051b05 !important;
+    color: #2b4680 !important;
 }
 .counter-sec .outer-box {
     background-color: #2b4680;
@@ -9702,5 +9727,19 @@ footer.footer-4 {
     color: #fff;
     font-weight: 600;
     font-size: 16px;
+}
+.box-banner-right-home6 h1{
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 65px;
+}
+.info-num h3{
+  font-size: 20px;
+  line-height: 30px;
+  margin-bottom: 5px;
+}
+.box-banner-service h1{
+  font-size: 45px;
+  line-height: 55px;
 }
 /*# sourceMappingURL=style.css.map */
